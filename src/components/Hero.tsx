@@ -33,8 +33,8 @@ const Hero = () => {
             <Link to="/contact" className="btn-primary flex items-center justify-center">
               Get Free Consultation
             </Link>
-            <Link to="/portfolio" className="btn-secondary flex items-center justify-center">
-              View Portfolio
+            <Link to="/contact" className="btn-secondary flex items-center justify-center bg-white border border-brand-dark text-brand-dark hover:bg-brand-dark hover:text-white">
+              Get Free Estimate
             </Link>
           </motion.div>
 

@@ -47,24 +47,32 @@ const Navbar = () => {
         </Link>
 
         {/* Desktop Links */}
-        <div className="hidden md:flex space-x-8 items-center">
+        <div className="hidden md:flex space-x-6 items-center">
           {navLinks.map((link) => (
             <Link
               key={link.name}
               to={link.href}
-              className={`text-sm font-medium hover:text-accent transition-colors uppercase tracking-widest ${
+              className={`text-[10px] font-bold hover:text-accent transition-colors uppercase tracking-[0.2em] ${
                 location.pathname === link.href ? 'text-accent border-b border-accent pb-1' : 'text-primary'
               }`}
             >
               {link.name}
             </Link>
           ))}
-          <Link
-            to="/contact"
-            className="bg-brand-dark text-white px-8 py-3 text-sm font-bold uppercase tracking-widest hover:bg-accent transition-all animate-fade-in"
-          >
-            Get Free Consultation
-          </Link>
+          <div className="flex items-center space-x-3 ml-4">
+            <Link
+              to="/contact"
+              className="bg-brand-dark text-white px-6 py-3 text-[10px] font-bold uppercase tracking-widest hover:bg-accent transition-all whitespace-nowrap"
+            >
+              Get Free Consultation
+            </Link>
+            <Link
+              to="/contact"
+              className="border border-brand-dark text-brand-dark px-6 py-3 text-[10px] font-bold uppercase tracking-widest hover:bg-brand-dark hover:text-white transition-all whitespace-nowrap"
+            >
+              Get Free Estimate
+            </Link>
+          </div>
         </div>
 
         {/* Mobile Toggle */}
@@ -90,13 +98,22 @@ const Navbar = () => {
               {link.name}
             </Link>
           ))}
-          <Link
-            to="/contact"
-            onClick={() => setIsOpen(false)}
-            className="bg-accent text-white px-6 py-3 rounded-md text-center font-medium"
-          >
-            Free Consultation
-          </Link>
+          <div className="flex flex-col space-y-3 pt-4">
+            <Link
+              to="/contact"
+              onClick={() => setIsOpen(false)}
+              className="bg-brand-dark text-white px-6 py-4 text-center text-xs font-bold uppercase tracking-widest"
+            >
+              Free Consultation
+            </Link>
+            <Link
+              to="/contact"
+              onClick={() => setIsOpen(false)}
+              className="border border-brand-dark text-brand-dark px-6 py-4 text-center text-xs font-bold uppercase tracking-widest"
+            >
+              Free Estimate
+            </Link>
+          </div>
         </motion.div>
       )}
     </nav>

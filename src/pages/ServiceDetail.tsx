@@ -150,7 +150,10 @@ const ServiceDetail = () => {
                     <span className="font-bold uppercase tracking-widest text-[10px]">Premium Materials</span>
                   </div>
                 </div>
-                <Link to="/contact" className="btn-primary block text-center w-full">Book Free Consultation</Link>
+                <div className="space-y-4">
+                  <Link to="/contact" className="btn-primary block text-center w-full">Book Free Consultation</Link>
+                  <Link to="/contact" className="block text-center w-full border border-brand-dark text-brand-dark px-6 py-4 text-[10px] font-bold uppercase tracking-widest hover:bg-brand-dark hover:text-white transition-all">Get Free Estimate</Link>
+                </div>
              </div>
           </div>
         </div>

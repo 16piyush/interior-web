@@ -17,7 +17,7 @@ const Contact = () => {
             <h2 className="text-4xl md:text-5xl font-serif text-brand-dark mb-10 uppercase tracking-tight leading-tight">Let's Design Your Dream Space Together</h2>
             <p className="text-brown-medium text-lg mb-12 font-light max-w-md leading-relaxed">
               Have a project in mind? We'd love to hear from you. Start your transformation 
-              journey with a free consultation today.
+              journey with a free consultation or estimate today.
             </p>
 
             <div className="space-y-10 mb-12">
@@ -96,6 +96,8 @@ const Contact = () => {
               <div className="space-y-3">
                 <label className="text-[10px] font-bold uppercase tracking-[0.2em] text-muted">Subject</label>
                 <select className="w-full bg-white border border-border-subtle px-6 py-4 text-xs font-bold tracking-widest focus:ring-1 focus:ring-accent outline-none appearance-none">
+                  <option>GET FREE ESTIMATE</option>
+                  <option>GET FREE CONSULTATION</option>
                   <option>HOME INTERIOR DESIGN</option>
                   <option>OFFICE INTERIOR</option>
                   <option>MODULAR KITCHEN</option>
