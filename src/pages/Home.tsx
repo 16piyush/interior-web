@@ -1,6 +1,7 @@
 import Hero from '../components/Hero';
 import Services from '../components/Services';
 import Testimonials from '../components/Testimonials';
+import WhyChooseUs from '../components/WhyChooseUs';
 import { motion } from 'motion/react';
 
 const Home = () => {
@@ -19,6 +20,7 @@ const Home = () => {
         </p>
       </div>
       <Services />
+      <WhyChooseUs />
       <Testimonials />
     </motion.div>
   );

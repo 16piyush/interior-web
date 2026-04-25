@@ -1,5 +1,6 @@
 import About from '../components/About';
 import Testimonials from '../components/Testimonials';
+import WhyChooseUs from '../components/WhyChooseUs';
 import { motion } from 'motion/react';
 
 const AboutPage = () => {
@@ -15,6 +16,7 @@ const AboutPage = () => {
         <p className="text-accent font-serif italic text-xl">The story behind Chandra Interior</p>
       </div>
       <About />
+      <WhyChooseUs />
       <Testimonials />
     </motion.div>
   );

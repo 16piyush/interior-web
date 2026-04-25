@@ -1,4 +1,4 @@
-import { Home, Briefcase, Utensils, Layers, Bed, Sofa, Bath } from 'lucide-react';
+import { Home, Briefcase, Utensils, Sofa, Bath } from 'lucide-react';
 
 export interface Service {
   id: string;
@@ -57,39 +57,7 @@ export const services: Service[] = [
       'https://images.unsplash.com/photo-1556911223-e45249281967?auto=format&fit=crop&q=80&w=800',
       'https://images.unsplash.com/photo-1556909212-d5b604ad9290?auto=format&fit=crop&q=80&w=800',
       'https://images.unsplash.com/photo-1556912177-c54030615ad1?auto=format&fit=crop&q=80&w=800',
-    ]
-  },
-  {
-    id: 'false-ceiling',
-    title: 'False Ceiling',
-    description: 'Innovative ceiling designs with modern lighting to enhance room ambience.',
-    longDescription: 'False ceilings aren\'t just about aesthetics; they improve acoustics and allow for sophisticated lighting designs. We offer a variety of materials and designs, from gypsum board to wooden accents, integrated with energy-efficient LED lighting.',
-    icon: Layers,
-    mainImage: 'https://images.unsplash.com/photo-1595428774223-ef0486bc050e?auto=format&fit=crop&q=80&w=1200',
-    gallery: [
-      'https://images.unsplash.com/photo-1595428774223-ef0486bc050e?auto=format&fit=crop&q=80&w=800',
-      'https://images.unsplash.com/photo-1616489953255-6b586cc849a6?auto=format&fit=crop&q=80&w=800',
-      'https://images.unsplash.com/photo-1513694203232-719a285e022f?auto=format&fit=crop&q=80&w=800',
-      'https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&q=80&w=800',
-      'https://images.unsplash.com/photo-1617224673199-526760670356?auto=format&fit=crop&q=80&w=800',
-      'https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&q=80&w=800',
-    ]
-  },
-  {
-    id: 'bedroom-design',
-    title: 'Bedroom Design',
-    description: 'Creating tranquil and luxurious private retreats for ultimate relaxation.',
-    longDescription: 'Your bedroom is your sanctuary. We design spaces that promote rest and rejuvenation, focusing on comfortable layouts, soft lighting, and textures that soothe the senses. From custom wardrobes to accent walls, we handle it all.',
-    icon: Bed,
-    mainImage: 'https://images.unsplash.com/photo-1616594111791-88842774db8a?auto=format&fit=crop&q=80&w=1200',
-    gallery: [
-      'https://images.unsplash.com/photo-1616594111791-88842774db8a?auto=format&fit=crop&q=80&w=800',
-      'https://images.unsplash.com/photo-1618219908412-a29a1bb7b86e?auto=format&fit=crop&q=80&w=800',
-      'https://images.unsplash.com/photo-1617325252241-d1bd44b207ca?auto=format&fit=crop&q=80&w=800',
-      'https://images.unsplash.com/photo-1560185127-6ed189bf02f4?auto=format&fit=crop&q=80&w=800',
-      'https://images.unsplash.com/photo-1595526114035-0d45ed16cfbf?auto=format&fit=crop&q=80&w=800',
-      'https://images.unsplash.com/photo-1540518614846-7eded433c457?auto=format&fit=crop&q=80&w=800',
-    ]
+    ],
   },
   {
     id: 'living-room',

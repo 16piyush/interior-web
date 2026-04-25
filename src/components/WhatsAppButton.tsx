@@ -1,4 +1,3 @@
-import { MessageCircle } from 'lucide-react';
 import { motion } from 'motion/react';
 
 const WhatsAppButton = () => {
@@ -16,7 +15,12 @@ const WhatsAppButton = () => {
       <span className="absolute right-full mr-4 bg-white text-primary px-4 py-2 rounded-lg py-2 text-sm font-bold shadow-lg opacity-0 group-hover:opacity-100 transition-opacity pointer-events-none whitespace-nowrap">
         Chat with us
       </span>
-      <MessageCircle size={32} />
+      <img 
+        src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" 
+        alt="WhatsApp"
+        className="w-8 h-8"
+        referrerPolicy="no-referrer"
+      />
     </motion.a>
   );
 };

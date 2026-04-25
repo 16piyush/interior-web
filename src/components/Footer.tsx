@@ -45,7 +45,7 @@ const Footer = () => {
           <div>
             <h4 className="text-white font-bold uppercase tracking-[0.2em] text-xs mb-8">Our Services</h4>
             <ul className="space-y-5">
-              {['Home Interior', 'Office Design', 'Modular Kitchen', 'False Ceiling', 'Renovation'].map((item) => (
+              {['Home Interior', 'Office Design', 'Modular Kitchen', 'Renovation'].map((item) => (
                 <li key={item}>
                   <Link to="/services" className="text-border-subtle/60 hover:text-accent transition-colors font-medium text-xs uppercase tracking-widest">
                     {item}

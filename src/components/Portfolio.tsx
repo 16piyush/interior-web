@@ -21,12 +21,6 @@ const projects = [
     size: 'small',
   },
   {
-    title: 'Serene Master Suite',
-    category: 'Residential',
-    image: 'https://images.unsplash.com/photo-1560185127-6ed189bf02f4?auto=format&fit=crop&q=80&w=800',
-    size: 'medium',
-  },
-  {
     title: 'Art Deco Living Room',
     category: 'Residential',
     image: 'https://images.unsplash.com/photo-1513694203232-719a285e022f?auto=format&fit=crop&q=80&w=1200',

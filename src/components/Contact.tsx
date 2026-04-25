@@ -1,5 +1,5 @@
 import { motion } from 'motion/react';
-import { Phone, Mail, MapPin, Send, MessageCircle } from 'lucide-react';
+import { Phone, Mail, MapPin, Send } from 'lucide-react';
 
 const Contact = () => {
   return (
@@ -61,7 +61,13 @@ const Contact = () => {
               rel="noopener noreferrer"
               className="inline-flex items-center gap-4 bg-[#25D366] text-white px-10 py-5 rounded-none font-bold uppercase tracking-widest text-xs hover:brightness-105 transition-all shadow-xl"
             >
-              <MessageCircle size={20} />
+              <img 
+                src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" 
+                alt="WhatsApp"
+                className="w-5 h-5 invert brightness-0"
+                style={{ filter: 'brightness(0) invert(1)' }}
+                referrerPolicy="no-referrer"
+              />
               Chat on WhatsApp
             </a>
           </motion.div>

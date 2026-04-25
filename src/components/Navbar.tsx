@@ -86,7 +86,7 @@ const Navbar = () => {
         <motion.div
           initial={{ opacity: 0, y: -20 }}
           animate={{ opacity: 1, y: 0 }}
-          className="md:hidden bg-beige-light border-t border-beige-dark absolute w-full px-6 py-8 flex flex-col space-y-6"
+          className="md:hidden bg-surface border-t border-border-subtle absolute left-0 w-full px-6 py-8 flex flex-col space-y-6 shadow-2xl"
         >
           {navLinks.map((link) => (
             <Link

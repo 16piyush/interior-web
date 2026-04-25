@@ -24,8 +24,8 @@ const About = () => {
         >
           <div className="relative z-10 overflow-hidden shadow-2xl border border-border-subtle">
             <img
-              src="https://images.unsplash.com/photo-1595428774223-ef0486bc050e?auto=format&fit=crop&q=80&w=1200"
-              alt="Interior Designer at Work"
+              src="https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&q=80&w=1200"
+              alt="Luxury Interior Design"
               className="w-full object-cover aspect-[4/5]"
               referrerPolicy="no-referrer"
             />
