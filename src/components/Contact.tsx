@@ -56,7 +56,7 @@ const Contact = () => {
             </div>
 
             <a
-              href="https://wa.me/919876543210"
+              href="https://wa.me/919560732752"
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center gap-4 bg-[#25D366] text-white px-10 py-5 rounded-none font-bold uppercase tracking-widest text-xs hover:brightness-105 transition-all shadow-xl"
